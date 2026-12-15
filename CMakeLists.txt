@@ -15,7 +15,7 @@ find_package(urdf REQUIRED)
 find_package(xacro REQUIRED)
 
 install(
-  DIRECTORY urdf rviz launch
+  DIRECTORY urdf
   DESTINATION share/${PROJECT_NAME})
 
 

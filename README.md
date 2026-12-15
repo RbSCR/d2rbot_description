@@ -8,10 +8,10 @@
 
 ## Overview
 
-Description package for D2Rbot
+Description package for D2Rbot.
 
-## To Do
+## Note
 
-- Add gazebo to the urdf and launch-file ?
+- Visualization launch files are in the d2rbot_description_visualization package.
 
 ---
